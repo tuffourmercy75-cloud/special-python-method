@@ -6,7 +6,8 @@ Requirements:
 Download Python 3.11 or a later version
 ‪‪https://www.python.org/ftp/python/3.11.0/python-3.11.0rc2-amd64.exe‬‬ 
 
-Download the latest version of VS Code:
+Download the latest version of VS Code or PyCharm:
 ‪‪https://code.visualstudio.com/download
+https://www.jetbrains.com/pycharm/  
 
-Alternatively, you can use Google Colab
+Alternatively, you can use Google Colab 
